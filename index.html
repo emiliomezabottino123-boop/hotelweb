@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Luxe Hotel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">Grand<span>Luxe</span></div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#habitaciones">Habitaciones</a></li>
+        <li><a href="#amenidades">Amenidades</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#reservar" class="btn-nav">Reservar</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#habitaciones">Habitaciones</a>
+      <a href="#amenidades">Amenidades</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#reservar" class="btn-nav">Reservar</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1600&q=80" alt="Hotel" />
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">Bienvenido a la excelencia</p>
+      <h1>Una experiencia<br /><span>inigualable</span></h1>
+      <p class="hero-sub">Descansa, disfruta y vive momentos únicos en el corazón de la ciudad.</p>
+      <div class="hero-btns">
+        <a href="#reservar" class="btn-primary">Reservar ahora</a>
+        <a href="#habitaciones" class="btn-outline">Ver habitaciones</a>
+      </div>
+    </div>
+    <div class="hero-scroll">&#8595; Explorar</div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat"><span>48</span><p>Habitaciones</p></div>
+    <div class="stat"><span>4.9</span><p>Calificación</p></div>
+    <div class="stat"><span>12</span><p>Años de experiencia</p></div>
+    <div class="stat"><span>3</span><p>Restaurantes</p></div>
+  </section>
+
+  <!-- HABITACIONES -->
+  <section class="section" id="habitaciones">
+    <div class="section-header">
+      <p class="section-tag">Alojamiento</p>
+      <h2>Nuestras Habitaciones</h2>
+      <p class="section-sub">Cada espacio diseñado para tu máximo confort y relajación.</p>
+    </div>
+    <div class="rooms-grid">
+      <div class="room-card">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80" alt="Suite Deluxe" /></div>
+        <div class="room-body">
+          <div class="room-top">
+            <h3>Suite Deluxe</h3>
+            <span class="room-price">$180 <small>/noche</small></span>
+          </div>
+          <p>Vista panorámica a la ciudad, cama king size y jacuzzi privado.</p>
+          <div class="room-features">
+            <span>👑 King size</span>
+            <span>🛁 Jacuzzi</span>
+            <span>🌆 Vista ciudad</span>
+            <span>📶 Wi-Fi</span>
+          </div>
+          <a href="#reservar" class="btn-room">Reservar</a>
+        </div>
+      </div>
+      <div class="room-card featured">
+        <div class="room-badge">Más popular</div>
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Suite Premium" /></div>
+        <div class="room-body">
+          <div class="room-top">
+            <h3>Suite Premium</h3>
+            <span class="room-price">$280 <small>/noche</small></span>
+          </div>
+          <p>Terraza privada, sala de estar y servicio de mayordomo 24/7.</p>
+          <div class="room-features">
+            <span>👑 King size</span>
+            <span>🏙️ Terraza</span>
+            <span>🍾 Mayordomo</span>
+            <span>🍳 Desayuno</span>
+          </div>
+          <a href="#reservar" class="btn-room">Reservar</a>
+        </div>
+      </div>
+      <div class="room-card">
+        <div class="room-img"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&q=80" alt="Habitación Clásica" /></div>
+        <div class="room-body">
+          <div class="room-top">
+            <h3>Habitación Clásica</h3>
+            <span class="room-price">$95 <small>/noche</small></span>
+          </div>
+          <p>Elegante y acogedora, perfecta para viajes de negocios o escapadas cortas.</p>
+          <div class="room-features">
+            <span>🛏️ Queen size</span>
+            <span>🖥️ Escritorio</span>
+            <span>📶 Wi-Fi</span>
+            <span>☕ Desayuno</span>
+          </div>
+          <a href="#reservar" class="btn-room">Reservar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMENIDADES -->
+  <section class="amenidades" id="amenidades">
+    <div class="section-header light">
+      <p class="section-tag">Servicios</p>
+      <h2>Amenidades</h2>
+      <p class="section-sub">Todo lo que necesitas para una estancia perfecta.</p>
+    </div>
+    <div class="amenidades-grid">
+      <div class="amenidad">
+        <div class="amenidad-icon">🏊</div>
+        <h4>Piscina infinita</h4>
+        <p>Abierta todo el año con vista al horizonte de la ciudad.</p>
+      </div>
+      <div class="amenidad">
+        <div class="amenidad-icon">💆</div>
+        <h4>Spa & Wellness</h4>
+        <p>Masajes, tratamientos faciales y zona de relajación.</p>
+      </div>
+      <div class="amenidad">
+        <div class="amenidad-icon">🍽️</div>
+        <h4>Restaurante Gourmet</h4>
+        <p>Cocina de autor con productos frescos de temporada.</p>
+      </div>
+      <div class="amenidad">
+        <div class="amenidad-icon">🏋️</div>
+        <h4>Gimnasio</h4>
+        <p>Equipamiento de última generación abierto las 24 horas.</p>
+      </div>
+      <div class="amenidad">
+        <div class="amenidad-icon">🚗</div>
+        <h4>Valet parking</h4>
+        <p>Servicio de estacionamiento incluido en todas las suites.</p>
+      </div>
+      <div class="amenidad">
+        <div class="amenidad-icon">🛎️</div>
+        <h4>Concierge 24/7</h4>
+        <p>Asistencia personalizada para cualquier necesidad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="section" id="galeria">
+    <div class="section-header">
+      <p class="section-tag">Imágenes</p>
+      <h2>Galería</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=800&q=80" alt="" /></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?w=600&q=80" alt="" /></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" alt="" /></div>
+      <div class="gallery-item wide"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=1000&q=80" alt="" /></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" alt="" /></div>
+    </div>
+  </section>
+
+  <!-- RESERVAR -->
+  <section class="reservar" id="reservar">
+    <div class="reservar-inner">
+      <div class="section-header light">
+        <p class="section-tag">Disponibilidad</p>
+        <h2>Haz tu reserva</h2>
+      </div>
+      <form class="reservar-form" id="reservar-form">
+        <div class="form-group">
+          <label>Check-in</label>
+          <input type="date" id="checkin" required />
+        </div>
+        <div class="form-group">
+          <label>Check-out</label>
+          <input type="date" id="checkout" required />
+        </div>
+        <div class="form-group">
+          <label>Huéspedes</label>
+          <select id="guests">
+            <option>1 persona</option>
+            <option>2 personas</option>
+            <option>3 personas</option>
+            <option>4+ personas</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Habitación</label>
+          <select id="room-type">
+            <option>Habitación Clásica</option>
+            <option>Suite Deluxe</option>
+            <option>Suite Premium</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary full">Verificar disponibilidad</button>
+      </form>
+      <div class="reservar-confirm" id="reservar-confirm" hidden>
+        <div class="confirm-icon">✓</div>
+        <h3>¡Solicitud enviada!</h3>
+        <p>Nos pondremos en contacto contigo en menos de 24 horas para confirmar tu reserva.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section" id="contacto">
+    <div class="section-header">
+      <p class="section-tag">Ubícanos</p>
+      <h2>Contacto</h2>
+    </div>
+    <div class="contacto-grid">
+      <div class="contacto-info">
+        <div class="contacto-item">
+          <span class="c-icon">📍</span>
+          <div><strong>Dirección</strong><p>Av. Principal 1234, Ciudad</p></div>
+        </div>
+        <div class="contacto-item">
+          <span class="c-icon">📞</span>
+          <div><strong>Teléfono</strong><p>+1 (555) 000-0000</p></div>
+        </div>
+        <div class="contacto-item">
+          <span class="c-icon">✉️</span>
+          <div><strong>Email</strong><p>info@grandluxe.com</p></div>
+        </div>
+        <div class="contacto-item">
+          <span class="c-icon">🕐</span>
+          <div><strong>Check-in / Check-out</strong><p>3:00 PM / 12:00 PM</p></div>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        <span>📍 Mapa interactivo</span>
+        <p>Integra Google Maps aquí</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="logo">Grand<span>Luxe</span></div>
+      <p>© 2024 GrandLuxe Hotel. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">TripAdvisor</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
